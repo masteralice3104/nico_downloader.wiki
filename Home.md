@@ -9,7 +9,8 @@
 | ページ | 内容 |
 | --- | --- |
 | [使い方](使い方) | インストール、初期設定、動画・ショートの保存 |
-| [設定項目](設定項目) | 保存形式、ファイル名、表示、プロフェッショナル設定 |
+| [設定項目](設定項目) | 保存形式、ファイル名、表示 |
+| [開発・サポート方針](開発・サポート方針) | 開発者の判断、PRの受付、対象外環境、権限・外部サーバーの考え方 |
 | [困ったときは](困ったときは) | よくある問題、通信・保存の確認、報告方法 |
 
 ## 主な機能
@@ -17,7 +18,7 @@
 - 通常動画（初期値は `sm` と数字）とショート（初期値は `ss` と数字）を保存します。
 - MP4（映像と音声）またはAAC（音声のみ）を選べます。AACでは拡張機能による映像データの取得を省きます。
 - 通常動画は基本のファイル名、または投稿者名・タイトル・動画番号を組み合わせたカスタム名を使えます。ショートは基本のファイル名を使います。
-- 取得できた動画情報をMP4・AACのメタデータに記録します。
+- 取得できた動画情報をMP4・AACのメタタグに記録します。
 - 任意で、ページが受信したコメントJSONを動画と同名の `.json` として保存できます。初期値はオフです。
 - 処理中は保存ボタンに状態を表示します。保存要求後のチェック表示は、ブラウザーへ保存を渡したことを示します。
 
@@ -35,11 +36,12 @@
 
 ## フィードバック
 
-開発者はTwitter（X）で「nico downloader」をエゴサしています。感想や使用報告には「nico downloader」を含めて投稿してください。不具合や要望は[GitHub Issue](https://github.com/masteralice3104/nico_downloader/issues/new)へお願いします。
+開発者はTwitter（X）で「nico downloader」をエゴサしています。感想や使用報告には「nico downloader」を含めて投稿してください。使い方の質問・相談・改善アイデアは[Discussions（掲示板）](https://github.com/masteralice3104/nico_downloader/discussions)へ、不具合の報告は[GitHub Issue](https://github.com/masteralice3104/nico_downloader/issues/new)へお願いします。
 
 ## 関連リンク
 
 - [Chrome Webストア](https://chromewebstore.google.com/detail/nico-downloader/dncjcadpoakefjpnabimpalenliehbig)
 - [リポジトリ](https://github.com/masteralice3104/nico_downloader)
 - [リリース一覧](https://github.com/masteralice3104/nico_downloader/releases)
+- [Discussions（掲示板）](https://github.com/masteralice3104/nico_downloader/discussions)
 - [Issue一覧](https://github.com/masteralice3104/nico_downloader/issues)
