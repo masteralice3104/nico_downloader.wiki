@@ -21,6 +21,19 @@
 
 ショートは「基本のファイル名」を使います。通常動画専用のカスタム保存名は反映されません。
 
+## 変換エンジンと完了判定
+
+現行コードは、公式の単一スレッド版 `@ffmpeg/core 0.12.10`（FFmpeg **5.1.4**）を使います。以前のCoreはFFmpeg 4.3.1ベースでした。
+
+- 映像・音声をコピーして結合・取り出す方式を維持しています。保存形式はMP4またはAACです。
+- `exec`の終了コードが **0の場合だけ** 出力を読み出し、従来と同じBlob・非表示リンク方式でブラウザーへ保存を渡します。旧Coreの`FFMPEG_END`通知は成功条件として使いません。
+- プレイリスト取得から変換・保存準備まで完了を待ち、成功・失敗のどちらでも処理中状態を解除します。
+- 失敗時は保存済みとして記録せず、ボタンを押し直すと再試行できます。詳しくは[困ったときは](困ったときは)を参照してください。
+
+WASM内部の最大メモリは旧Coreの1GiBから**2GiB**へ増えました。初期メモリは32MiBです。この上限は保存ファイルのサイズ上限そのものではなく、入力ファイル・出力データなどのJavaScript側メモリも別途使用します。単一スレッドの既存構成を維持しており、メモリ不足や処理時間の問題がすべて解消するわけではありません。
+
+今回の移行で追加権限や外部サーバーは増やしていません。同梱Coreのライセンスとソース・配布元は[LICENSE](https://github.com/masteralice3104/nico_downloader/blob/v4/nico_downloader/LICENSE)に記載しています。
+
 ## 利用環境・注意事項
 
 - サポート対象はChromeです。EdgeなどChrome以外のブラウザーは対象外です。
@@ -31,7 +44,7 @@
 
 ## このWikiの対象
 
-このWikiは、2026年10月25日時点の[`v4`ブランチの実装（`3d0fd42`）](https://github.com/masteralice3104/nico_downloader/tree/3d0fd4200676ba715a8c8f5694ec1d4b2c4eb74f)を基準にしています。マニフェストのバージョン表記は `5.0.0.22` です。Chrome Webストアの配布版と、説明している画面・機能が異なる場合があります。
+このWikiは、2026年10月25日時点の[`v4`ブランチの実装（`1afd342`）](https://github.com/masteralice3104/nico_downloader/tree/1afd342be4e8ee0935e36774494c795c60069e54)を基準にしています。マニフェストのバージョン表記は `5.0.0.22` です。Chrome Webストアの配布版と、説明している画面・機能が異なる場合があります。
 
 ## 感想・使用報告もお待ちしています
 
@@ -45,5 +58,6 @@
 
 - [Chrome Webストア](https://chromewebstore.google.com/detail/nico-downloader/dncjcadpoakefjpnabimpalenliehbig)
 - [リポジトリ・README](https://github.com/masteralice3104/nico_downloader)
+- [リリースノート](https://github.com/masteralice3104/nico_downloader#リリースノート)
 - [Issue一覧](https://github.com/masteralice3104/nico_downloader/issues)
 - [不具合や要望のIssueを作成](https://github.com/masteralice3104/nico_downloader/issues/new)
