@@ -33,6 +33,14 @@
 
 このWikiは、2026年10月25日時点の[`v4`ブランチの実装（`3d0fd42`）](https://github.com/masteralice3104/nico_downloader/tree/3d0fd4200676ba715a8c8f5694ec1d4b2c4eb74f)を基準にしています。マニフェストのバージョン表記は `5.0.0.22` です。Chrome Webストアの配布版と、説明している画面・機能が異なる場合があります。
 
+## 感想・使用報告もお待ちしています
+
+開発者はTwitter（X）で「nico downloader」をエゴサしています。
+
+**ぜひ「nico downloader」を含めてツイートしてください！** 使ってみた感想や「動いた！」という使用報告など、お気軽にどうぞ。
+
+不具合の詳しい報告や対応が必要な内容は、[GitHubのIssue](https://github.com/masteralice3104/nico_downloader/issues/new)へお願いします。
+
 ## 関連リンク
 
 - [Chrome Webストア](https://chromewebstore.google.com/detail/nico-downloader/dncjcadpoakefjpnabimpalenliehbig)
