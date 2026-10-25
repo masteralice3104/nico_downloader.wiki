@@ -65,3 +65,7 @@ CoreとBlob・非表示リンクによる保存方式は維持しています。
 - [リリースノート](https://github.com/masteralice3104/nico_downloader#リリースノート)
 - [Issue一覧](https://github.com/masteralice3104/nico_downloader/issues)
 - [不具合や要望のIssueを作成](https://github.com/masteralice3104/nico_downloader/issues/new)
+
+設定の一括読み込み、ページ移動中の表示保護、保存名の共通調整、変換前の情報補完、通信の時間制限・再試行条件、完了件数による進捗表示を改善しました。更新後の確認項目は[困ったときは](困ったときは#更新後に確認する項目)にまとめています。Core・保存方式・権限は変更していません。
+
+ショートの高速切り替え時は、ページの動画番号付きPOST応答から記録した親URL候補も利用します。候補の保持と本文検証で、戻った際の親URLの取りこぼしを抑えます。詳しくは[困ったときは](困ったときは#ショートを素早く切り替えた後子m3u8しか見つからない)を参照してください。
